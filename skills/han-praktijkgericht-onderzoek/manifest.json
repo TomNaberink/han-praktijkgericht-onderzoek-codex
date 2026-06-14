@@ -1,0 +1,33 @@
+{
+  "name": "han-praktijkgericht-onderzoek",
+  "adapter_version": "0.1.0",
+  "generated_for": "codex",
+  "language": "nl",
+  "scope": "HAN practice-oriented qualitative research H1-H3",
+  "workflows": [
+    "han/deep-research",
+    "han/scriptie-writer",
+    "han/source-check",
+    "han/scriptie-reviewer",
+    "han/scriptie-pipeline"
+  ],
+  "source_materials": [
+    {
+      "name": "Praktijkgericht kwalitatief onderzoek",
+      "use": "methodological grounding for practice-oriented qualitative research"
+    },
+    {
+      "name": "H1 tm H3 instructies voor scriptie schrijven.docx",
+      "use": "HAN chapter requirements for H1-H3"
+    },
+    {
+      "name": "prompting vorm h1 tm h3.docx",
+      "use": "student coaching and writing process behavior"
+    }
+  ],
+  "distribution_notes": [
+    "The skill uses curated Markdown references instead of absolute local source paths.",
+    "V1 produces Word-ready Markdown, not DOCX/PDF files.",
+    "V2 may add DOCX/PDF generation."
+  ]
+}

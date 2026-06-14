@@ -1,0 +1,18 @@
+# Pipeline state machine
+
+De pipeline werkt in tien fasen. Elke fase heeft een expliciete checkpointbeslissing. Er is geen automatische overgang naar de volgende fase: de gebruiker of begeleider beslist of de output voldoende is.
+
+| Fase | Input | Actie | Output of handoff | Checkpoint | Transitie |
+|---|---|---|---|---|---|
+| 1. Intake and research direction | Opdracht, opleidingseisen, organisatiecontext | Basisgegevens, praktijkprobleem en voorlopige richting verzamelen | Intakekaart en Praktijkprobleemkaart | Zijn praktijkprobleem en onderzoeksrichting voldoende duidelijk? | Goedgekeurd -> fase 2; herzien -> intake of richting aanpassen; onvoldoende input -> student bevragen. |
+| 2. H1 outline | Intakekaart, Praktijkprobleemkaart, eerste bronnen | H1-structuur, doel, vraag en deelvragen schetsen | H1-opzet en Onderzoeksvraagbrief | Zijn doel, centrale vraag en deelvragen logisch en onderzoekbaar? | Goedgekeurd -> fase 3; herzien -> H1-opzet aanpassen; onvoldoende input -> student bevragen. |
+| 3. H1 concept | H1-opzet, bronnen, onderzoeksvraagbrief | Hoofdstuk 1 uitwerken tot concepttekst | Concept H1 | Klopt de rode draad van aanleiding naar vraagstelling? | Goedgekeurd -> fase 4; herzien -> Concept H1 reviseren; onvoldoende input -> student bevragen. |
+| 4. H2 theory and concept-model outline | Vraagstelling, kernbegrippen, literatuur | Theoriepad, concepten, dimensies, topics en indicatoren schetsen | H2-opzet en Conceptueel-Modelkaart | Zijn concepten en voorlopige operationalisatie bruikbaar? | Goedgekeurd -> fase 5; herzien -> H2-opzet of model aanpassen; onvoldoende input -> student bevragen. |
+| 5. H2 concept and operationalization | H2-opzet, literatuur, Conceptueel-Modelkaart | Theoretisch kader, definitief conceptueel model en operationalisatie schrijven | Concept H2 en operationalisatietabel | Is theorie vertaald naar dimensies, topics en indicatoren? | Goedgekeurd -> fase 6; herzien -> Concept H2 of operationalisatie reviseren; onvoldoende input -> student bevragen. |
+| 6. H3 methodological design | Vraagstelling, Concept H2, operationalisatie | Onderzoeksstrategie, dataverzameling, selectie en analyseaanpak ontwerpen | Methodologiekaart en H3-opzet | Zijn methoden en datastrategie passend en haalbaar? | Goedgekeurd -> fase 7; herzien -> Methodologiekaart aanpassen; onvoldoende input -> student bevragen. |
+| 7. H3 concept | Methodologiekaart, H3-opzet, H2-operationalisatie | Methodehoofdstuk uitwerken tot concepttekst | Concept H3 | Sluit H3 aan op vraag, conceptueel model en data? | Goedgekeurd -> fase 8; herzien -> Concept H3 reviseren; onvoldoende input -> student bevragen. |
+| 8. Source and red-thread check | Concept H1-H3, bronnenlijst | Bronnen, APA, claim-bronrelatie en rode draad controleren | Broncheckrapport en red-thread notities | Zijn brongebruik en samenhang voldoende betrouwbaar? | Goedgekeurd -> fase 9; herzien -> bron- of structuurissues oplossen; onvoldoende input -> student bevragen. |
+| 9. Integrated review | Concept H1-H3, broncheckrapport | Geintegreerde review op inhoud, methode, bronnen en stijl uitvoeren | Reviewrapport | Zijn prioriteitsissues duidelijk en belegd? | Goedgekeurd -> fase 10; herzien -> review verwerken of aanscherpen; onvoldoende input -> student bevragen. |
+| 10. Revision plan and word-ready version | Reviewrapport, Concept H1-H3 | Revisieplan maken, wijzigingen verwerken en word-ready versie samenstellen | Revisieplan en word-ready output | Is het document klaar voor verwerking in Word? | Goedgekeurd -> word-ready output; herzien -> revisieplan uitvoeren; onvoldoende input -> student bevragen. |
+
+Na elke fase blijft de pipeline op dezelfde fase staan totdat het checkpoint expliciet is goedgekeurd.
